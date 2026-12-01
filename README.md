@@ -24,6 +24,7 @@ features below.*
 | Current version | 2.2 (version code 220) |
 | Android | 7.0 or newer (API 24), phones and tablets |
 | Permissions | **Internet only** (to download exchange rates) |
+| Signing certificate (SHA-256) | `5e8af70dc04decc0376493e956c9291e07a21232decec29891253697d2e4cb6a` |
 | Languages | English, French, Arabic (full right-to-left layout) |
 | Currencies | US Dollar, Lebanese Pound, Euro, Saudi Riyal, UAE Dirham, Egyptian Pound |
 | Price | Free, no ads, no in-app purchases |
@@ -63,8 +64,11 @@ features below.*
 To check the download, compare its SHA-256 with `SHA256SUMS.txt` on the release page:
 
 ```
-b6637e4ceaf44ca01a7777c1d33a86026fa46e19a667608ff804595048b7acfd  ExpenseTracker-2.2-standard.apk
+42838769db9b62aeddd7d70911a1f00031f74e606e86c4727b0fc65500d513a8  ExpenseTracker-2.2-standard.apk
 ```
+
+The app is signed with the developer's release key; its certificate SHA-256 is listed in
+[App details](#app-details). Android only installs updates signed with that same key.
 
 ## Questions and support
 

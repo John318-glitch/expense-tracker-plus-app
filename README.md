@@ -132,7 +132,7 @@ Installing a newer version over an older one keeps your data.
 To check the download, compare its SHA-256 with `SHA256SUMS.txt` on the release page:
 
 ```
-6aabf6ce18c0e6f75fe07acb342faf83a696a1483df49df3fd6cb177c57d625f  ExpenseTracker-2.3.1-standard.apk
+aedbf983b8470b966c71f18b3c06bb4c9c08d94384980d1d49ab900d3f804b15  ExpenseTracker-2.3.1-standard.apk
 ```
 
 The app is signed with the developer's release key; its certificate SHA-256 is listed in

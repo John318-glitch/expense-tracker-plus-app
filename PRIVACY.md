@@ -1,6 +1,6 @@
 # Privacy policy: Expense Tracker Plus
 
-*Effective 2 December 2026. Applies to Expense Tracker Plus for Android, version 2.3 (package
+*Effective 2 December 2026. Applies to Expense Tracker Plus for Android, version 2.3.1 (package
 `com.cmps445.expensetracker`), as published on this page. The earlier policy (version 2.2) is in
 this page's history on GitHub.*
 

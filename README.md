@@ -4,7 +4,7 @@ A private, offline-first expense tracker for Android, in **English, French and A
 **six currencies** and live exchange rates. No account, no ads, no tracking: your expenses stay
 on your phone.
 
-**[Download version 2.3 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3)**
+**[Download version 2.3.1 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3.1)**
 · **[All versions](https://github.com/John318-glitch/expense-tracker-plus-app/releases)**
 · **[What's new](#whats-new-in-each-version)** · **[Privacy policy](PRIVACY.md)**
 
@@ -13,8 +13,8 @@ on your phone.
 | ![Overview, English (wide layout)](screenshots/pc-dashboard-english.jpg) | ![Overview, Arabic (phone layout)](screenshots/phone-dashboard-arabic.jpg) |
 | ![Currency converter, French (phone layout)](screenshots/phone-converter-french.jpg) | ![Overview, Arabic (wide layout)](screenshots/pc-dashboard-arabic.jpg) |
 
-*Screenshots from version 2.1 with sample data. Versions 2.2 and 2.3 add the features below;
-2.3 also has a new look ("Cedar and tiles") with the same screens.*
+*Screenshots from version 2.1 with sample data. Versions 2.2, 2.3 and 2.3.1 add the features below;
+2.3 has a new look ("Cedar and tiles"), and 2.3.1 lets you choose between three looks.*
 
 ## App details
 
@@ -22,7 +22,7 @@ on your phone.
 |---|---|
 | App name | Expense Tracker Plus |
 | Package name | `com.cmps445.expensetracker` |
-| Current version | 2.3 (version code 230) |
+| Current version | 2.3.1 (version code 231) |
 | Android | 7.0 or newer (API 24), phones and tablets |
 | Permissions | **Internet** (to download exchange rates) and **fingerprint** (only used if you turn on the optional app lock) |
 | Signing certificate (SHA-256) | `5e8af70dc04decc0376493e956c9291e07a21232decec29891253697d2e4cb6a` |
@@ -44,21 +44,40 @@ on your phone.
   While the lock is on, screenshots and screen recording of the app are blocked.
 * **Quick add that learns:** an expense you log 3 times gets its own one-tap button, with Undo.
   Pin or hide buttons; regular payments (rent, a phone bill) are marked when they are due.
-* **Budgets:** a monthly budget plus optional limits per category, with warnings at 80% and
-  when over.
-* **Your own categories** next to the built-in ones, each with its own filter, colour and budget.
+* **Budgets:** a monthly budget plus optional limits per category; bars turn orange at 75% and red
+  at 90%, with a warning when a limit is near or passed.
+* **Your own categories** next to the built-in ones, each with its own filter, colour and budget,
+  and a ready-made icon picked from its name (Gym, Rent, Coffee...).
 * **One currency for the whole app:** pick a currency anywhere and every total, chart and the
   converter switch to it. Each expense keeps the amount and currency it was entered in.
 * **Live exchange rates** while the app is open, checked before use; works offline with the last
   good rates.
-* **Reports:** monthly totals, a 6-month trend, spending per category and a month calendar.
-* **Expenses list** with search, category filters and four sort orders.
-* Light and dark themes, CSV export, a guided tour, and a "what's new" tour after each update.
+* **Reports:** monthly totals, the last 6 months as columns or as a trend (trend line, average,
+  estimate for next month), spending per category and a month calendar.
+* **Cashflow page:** your current balance, income and expense totals that switch the list, search,
+  a sort menu and a category filter.
+* **Three looks** (Cedar, Classic, Notebook), each light and dark, CSV export, a guided tour, and a
+  "what's new" tour after each update.
 
 ## What's new in each version
 
 Every version stays available on the [releases page](https://github.com/John318-glitch/expense-tracker-plus-app/releases).
 Installing a newer version over an older one keeps your data.
+
+### 2.3.1 (December 2026)
+
+* **Three looks** to choose from in Settings: Cedar, Classic (the violet look of 2.2) and
+  Notebook (a paper ledger with a typewriter font), each in light and dark.
+* **Cashflow page** (was Expenses): the current balance at the top, Income and Expenses cards
+  that switch the list, and a sort menu and a category filter next to the search. Its sizes
+  follow the screen, from small phones to tablets.
+* **Trend view** in Reports for the last 6 months, with the direction and an estimate for next
+  month.
+* **Icons for your own categories**, chosen from the name (in English, French or Arabic).
+* A text cursor you can move, a calendar spanning 10 years either way, smoother shapes, pop-ups
+  that fade out, budget colours at 75% and 90%, and a wallet that opens on the Budget tab.
+* No new permissions and no change to how your data is handled. Installs over 2.3 and keeps
+  your data.
 
 ### 2.3 (December 2026)
 
@@ -103,8 +122,8 @@ Installing a newer version over an older one keeps your data.
 
 ## Installing
 
-1. Download `ExpenseTracker-2.3-standard.apk` from the
-   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3)
+1. Download `ExpenseTracker-2.3.1-standard.apk` from the
+   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3.1)
    (older versions are on the [releases list](https://github.com/John318-glitch/expense-tracker-plus-app/releases)).
 2. Open it on the phone and allow installing apps from that source when Android asks.
 3. Android may show a Play Protect notice because the app is not from Google Play yet. Choose
@@ -113,7 +132,7 @@ Installing a newer version over an older one keeps your data.
 To check the download, compare its SHA-256 with `SHA256SUMS.txt` on the release page:
 
 ```
-c8a5805698e31222598b95129c91903f73052e1d0fca62225df4f0bd55a5b06c  ExpenseTracker-2.3-standard.apk
+6aabf6ce18c0e6f75fe07acb342faf83a696a1483df49df3fd6cb177c57d625f  ExpenseTracker-2.3.1-standard.apk
 ```
 
 The app is signed with the developer's release key; its certificate SHA-256 is listed in
@@ -129,6 +148,6 @@ Expense Tracker Plus is not open source; its source code is not published here. 
 2026 the owner of this repository. All rights reserved. The app may be downloaded and installed
 for personal use; it may not be redistributed, modified or sold without written permission.
 
-The app includes: the LÖVE 11.5 engine (zlib licence), the Poppins and IBM Plex Sans Arabic
+The app includes: the LÖVE 11.5 engine (zlib licence), the Poppins, IBM Plex Sans Arabic and IBM Plex Mono
 fonts (SIL Open Font Licence 1.1) and Font Awesome Free icons (CC BY 4.0); the font and icon
 licences are included in the app. Exchange rates come from [FloatRates](http://www.floatrates.com).

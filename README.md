@@ -4,7 +4,7 @@ A private, offline-first expense tracker for Android, in **English, French and A
 **six currencies** and live exchange rates. No account, no ads, no tracking: your expenses stay
 on your phone.
 
-**[Download version 2.3.1 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3.1)**
+**[Download version 2.3.2 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3.2)**
 · **[All versions](https://github.com/John318-glitch/expense-tracker-plus-app/releases)**
 · **[What's new](#whats-new-in-each-version)** · **[Privacy policy](PRIVACY.md)**
 
@@ -13,8 +13,9 @@ on your phone.
 | ![Overview, English (wide layout)](screenshots/pc-dashboard-english.jpg) | ![Overview, Arabic (phone layout)](screenshots/phone-dashboard-arabic.jpg) |
 | ![Currency converter, French (phone layout)](screenshots/phone-converter-french.jpg) | ![Overview, Arabic (wide layout)](screenshots/pc-dashboard-arabic.jpg) |
 
-*Screenshots from version 2.1 with sample data. Versions 2.2, 2.3 and 2.3.1 add the features below;
-2.3 has a new look ("Cedar and tiles"), and 2.3.1 lets you choose between three looks.*
+*Screenshots from version 2.1 with sample data. Versions 2.2 to 2.3.2 add the features below;
+2.3 has a new look ("Cedar and tiles"), 2.3.1 lets you choose between three looks, and 2.3.2
+starts new installs in the Classic look.*
 
 ## App details
 
@@ -22,7 +23,7 @@ on your phone.
 |---|---|
 | App name | Expense Tracker Plus |
 | Package name | `com.cmps445.expensetracker` |
-| Current version | 2.3.1 (version code 231) |
+| Current version | 2.3.2 (version code 232) |
 | Android | 7.0 or newer (API 24), phones and tablets |
 | Permissions | **Internet** (to download exchange rates) and **fingerprint** (only used if you turn on the optional app lock) |
 | Signing certificate (SHA-256) | `5e8af70dc04decc0376493e956c9291e07a21232decec29891253697d2e4cb6a` |
@@ -55,14 +56,36 @@ on your phone.
 * **Reports:** monthly totals, the last 6 months as columns or as a trend (trend line, average,
   estimate for next month), spending per category and a month calendar.
 * **Cashflow page:** your current balance, income and expense totals that switch the list, search,
-  a sort menu and a category filter.
-* **Three looks** (Cedar, Classic, Notebook), each light and dark, CSV export, a guided tour, and a
+  a sort menu and a filter by category, dates (last 7 or 30 days, this or last month, last 3
+  months, this year) and amount.
+* **Import from another expense app:** pick its CSV or Excel (.xlsx) export; you see a preview
+  before anything is added, records already in the app are skipped, and Undo takes it back.
+* **Backup and restore:** one backup file with your records, budgets, bills and settings, saved
+  where you choose; restore it on the same or a new phone, with Undo.
+* **Three looks** (Classic, Cedar, Notebook), each light and dark, CSV export, a guided tour, and a
   "what's new" tour after each update.
 
 ## What's new in each version
 
 Every version stays available on the [releases page](https://github.com/John318-glitch/expense-tracker-plus-app/releases).
 Installing a newer version over an older one keeps your data.
+
+### 2.3.2 (December 2026)
+
+* **Import from another expense app:** its CSV or Excel (.xlsx) export, picked with Android's own
+  file picker. A preview shows how the columns are read before anything is added; records
+  already in the app are left out, and Import has Undo.
+* **Backup and restore:** *Save backup* writes one file with your expenses, income, budgets,
+  bills and look / language / currency settings (never your PIN or app-lock data) to a place you
+  choose with Android's own Save dialog. *Restore a backup* checks the file first, asks before
+  replacing anything, and offers Undo.
+* **Export to CSV** now also uses Android's Save dialog, so the file goes where you choose.
+* **Filter by dates and amount** on the Cashflow page, next to the category filter.
+* New installs start in the **Classic** look; an installed app keeps the look you chose.
+* **Fix:** on some phones (seen on a Samsung), the app could stop with "Could not open file ...
+  (not found)" after Android cleaned up its cache. The app is now read straight from the APK.
+* No new permissions: the file picker and the Save dialog are Android's own and give the app
+  only the one file you pick, once. Installs over 2.3.1 and keeps your data.
 
 ### 2.3.1 (December 2026)
 
@@ -117,13 +140,14 @@ Installing a newer version over an older one keeps your data.
 * No account, no sign-in, no analytics, no ads, no crash reporting.
 * The only network use is downloading the public exchange-rate list from FloatRates while the
   app is open. Nothing about you or your expenses is sent.
-* Nothing runs in the background. Android's cloud backup is switched off for this app.
+* Nothing runs in the background. Android's cloud backup is switched off for this app; your
+  own backup file is made only when you ask, and saved only where you choose.
 * Full details: [PRIVACY.md](PRIVACY.md).
 
 ## Installing
 
-1. Download `ExpenseTracker-2.3.1-standard.apk` from the
-   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3.1)
+1. Download `ExpenseTracker-2.3.2-standard.apk` from the
+   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3.2)
    (older versions are on the [releases list](https://github.com/John318-glitch/expense-tracker-plus-app/releases)).
 2. Open it on the phone and allow installing apps from that source when Android asks.
 3. Android may show a Play Protect notice because the app is not from Google Play yet. Choose
@@ -132,7 +156,7 @@ Installing a newer version over an older one keeps your data.
 To check the download, compare its SHA-256 with `SHA256SUMS.txt` on the release page:
 
 ```
-79a47a5e27c75d098966b51701adda49996f2f2ec18c469eb104406b00758a49  ExpenseTracker-2.3.1-standard.apk
+08ff563fe530833b12501429caf5b776527d4a9327cab3b51c4af8587db461ff  ExpenseTracker-2.3.2-standard.apk
 ```
 
 The app is signed with the developer's release key; its certificate SHA-256 is listed in

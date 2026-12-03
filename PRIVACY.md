@@ -1,8 +1,8 @@
 # Privacy policy: Expense Tracker Plus
 
-*Effective 2 December 2026. Applies to Expense Tracker Plus for Android, version 2.3.1 (package
-`com.cmps445.expensetracker`), as published on this page. The earlier policy (version 2.2) is in
-this page's history on GitHub.*
+*Effective 3 December 2026. Applies to Expense Tracker Plus for Android, version 2.3.2 (package
+`com.cmps445.expensetracker`), as published on this page. Earlier policies (versions 2.2 and
+2.3.1) are in this page's history on GitHub.*
 
 Expense Tracker Plus is built so that your financial information stays with you. **The developer
 does not collect, receive, store, sell or share any personal data.**
@@ -18,7 +18,9 @@ To work, the app saves what you enter, **only in its private storage on your dev
   choices, and the count of wrong PINs with the waiting time;
 * your settings (language, theme, currency, tour progress);
 * your quick-add choices (pinned and hidden buttons);
-* the latest exchange rates.
+* the latest exchange rates;
+* after you restore a backup: a copy of the data it replaced, so that *Undo* can bring it back
+  (removed by *Delete all expenses*).
 
 This information never leaves your device through the app. Other apps cannot read it (Android's
 app sandbox). The app does not create an account and does not ask for your name, e-mail address,
@@ -53,7 +55,10 @@ The app asks Android for two permissions:
   sees or stores your fingerprint.
 
 It does not access your contacts, photos, files, camera, microphone, location, notifications,
-SMS, calls or Bluetooth. While the app lock is on, the app asks Android to block screenshots,
+SMS, calls or Bluetooth. It has no storage permission: when you import a file, restore a backup
+or save one (section 6 and 7), Android's own file picker or Save dialog lets the app read or
+write **only the one file you pick, once**; the app keeps no lasting access to it or to its
+folder. While the app lock is on, the app asks Android to block screenshots,
 screen recording and its preview in Recent apps.
 
 ## 5. Background activity
@@ -64,12 +69,23 @@ leave the app, it pauses: no exchange-rate download starts until you come back t
 ## 6. Backups
 
 The app turns off Android's automatic cloud backup, so your data is not copied to Google Drive
-by Android. Your expenses stay on the phone unless you export them yourself.
+by Android. Your expenses stay on the phone unless you export them or save a backup yourself.
+
+* **Save backup** (*Settings*) makes one file with your expenses, income, budgets, bills,
+  quick-add choices and your look, theme, language and currency settings. It never contains your
+  PIN, app-lock data or the exchange rates. Android's Save dialog asks where to put it; the app
+  sends it nowhere else. Where you keep that file (and who can read it there) is up to you.
+* **Restore a backup** reads one file you pick. The app checks that it is a complete backup made
+  by this app and asks before replacing your data.
 
 ## 7. Export and deletion
 
-* **Export:** *Settings > Export to CSV* creates a spreadsheet file of your expenses in the app's
-  own data folder, only when you ask for it. What you do with that file is up to you.
+* **Export:** *Settings > Export to CSV* creates a spreadsheet file of your expenses only when you
+  ask for it, saved where you choose with Android's Save dialog. What you do with that file is
+  up to you.
+* **Import:** *Settings > Import from another app* reads the one CSV or Excel file you pick and
+  adds its records to the app on your phone, after showing you a preview. Nothing is sent
+  anywhere.
 * **Deletion:** *Settings > Delete all expenses* erases your expenses. Uninstalling the app
   removes all of its data (expenses, income, bills, budgets, lock and settings) from the device.
 

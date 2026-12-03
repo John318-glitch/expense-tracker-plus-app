@@ -1,8 +1,8 @@
 # Privacy policy: Expense Tracker Plus
 
-*Effective 3 December 2026. Applies to Expense Tracker Plus for Android, version 2.3.2 (package
-`com.cmps445.expensetracker`), as published on this page. Earlier policies (versions 2.2 and
-2.3.1) are in this page's history on GitHub.*
+*Effective 3 December 2026. Applies to Expense Tracker Plus for Android, version 2.4 (package
+`com.cmps445.expensetracker`), as published on this page. Earlier policies (versions 2.2 to
+2.3.2) are in this page's history on GitHub.*
 
 Expense Tracker Plus is built so that your financial information stays with you. **The developer
 does not collect, receive, store, sell or share any personal data.**
@@ -12,11 +12,19 @@ does not collect, receive, store, sell or share any personal data.**
 To work, the app saves what you enter, **only in its private storage on your device**:
 
 * your expenses and your income (amount, currency, category, description and date);
-* your bills and subscriptions (amount, currency, category, next due date and repeat);
+* your bills and subscriptions (amount, currency, category, next due date, repeat, and whether
+  you pay or receive them), and how a payment covering several months is shared over them;
+* your savings goals and what you set aside for them, and the debts and loans you record (the
+  amount, dates and the name you give the other person);
 * your monthly budget and any limits per category;
 * if you turn on the app lock: a salted hash of your PIN (never the PIN itself), your lock
   choices, and the count of wrong PINs with the waiting time;
-* your settings (language, theme, currency, tour progress);
+* your settings (language, theme, look, currency, carry over, the four converter currencies,
+  tour and setup progress);
+* the **country you choose** in the setup or in Settings. The app never reads your location,
+  your phone's region or its language settings: only what you pick from the list. It is used on
+  the phone to suggest a language and currencies and to show month names the way they are said
+  there;
 * your quick-add choices (pinned and hidden buttons);
 * the latest exchange rates;
 * after you restore a backup: a copy of the data it replaced, so that *Undo* can bring it back
@@ -72,7 +80,8 @@ The app turns off Android's automatic cloud backup, so your data is not copied t
 by Android. Your expenses stay on the phone unless you export them or save a backup yourself.
 
 * **Save backup** (*Settings*) makes one file with your expenses, income, budgets, bills,
-  quick-add choices and your look, theme, language and currency settings. It never contains your
+  savings, debts and loans, quick-add choices and your look, theme, language, currency, country
+  and carry-over settings. It never contains your
   PIN, app-lock data or the exchange rates. Android's Save dialog asks where to put it; the app
   sends it nowhere else. Where you keep that file (and who can read it there) is up to you.
 * **Restore a backup** reads one file you pick. The app checks that it is a complete backup made

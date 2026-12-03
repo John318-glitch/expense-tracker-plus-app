@@ -1,21 +1,21 @@
 # Expense Tracker Plus
 
-A private, offline-first expense tracker for Android, in **English, French and Arabic**, with
-**six currencies** and live exchange rates. No account, no ads, no tracking: your expenses stay
+A private, offline-first expense tracker for Android, in **ten languages** (English, Arabic,
+French, Spanish, Portuguese, German, Russian, Turkish, Indonesian and Italian), with **147
+currencies** and live exchange rates. No account, no ads, no tracking: your expenses stay
 on your phone.
 
-**[Download version 2.3.2 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3.2)**
+**[Download version 2.4 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.4)**
 · **[All versions](https://github.com/John318-glitch/expense-tracker-plus-app/releases)**
 · **[What's new](#whats-new-in-each-version)** · **[Privacy policy](PRIVACY.md)**
 
 | | |
 |---|---|
-| ![Overview, English (wide layout)](screenshots/pc-dashboard-english.jpg) | ![Overview, Arabic (phone layout)](screenshots/phone-dashboard-arabic.jpg) |
-| ![Currency converter, French (phone layout)](screenshots/phone-converter-french.jpg) | ![Overview, Arabic (wide layout)](screenshots/pc-dashboard-arabic.jpg) |
+| ![Overview, English (phone, Classic look)](screenshots/phone-overview-english.jpg) | ![First-start setup: language and currency suggested for the chosen country](screenshots/phone-setup-english.jpg) |
+| ![Currency converter with four chosen currencies, Arabic (phone, Cedar look)](screenshots/phone-converter-arabic.jpg) | ![Searchable currency list, German](screenshots/phone-currencies-german.jpg) |
+| ![Overview, English (wide layout)](screenshots/pc-overview-english.jpg) | ![Overview, Arabic (wide layout)](screenshots/pc-overview-arabic.jpg) |
 
-*Screenshots from version 2.1 with sample data. Versions 2.2 to 2.3.2 add the features below;
-2.3 has a new look ("Cedar and tiles"), 2.3.1 lets you choose between three looks, and 2.3.2
-starts new installs in the Classic look.*
+*Screenshots of version 2.4 with sample data.*
 
 ## App details
 
@@ -23,21 +23,26 @@ starts new installs in the Classic look.*
 |---|---|
 | App name | Expense Tracker Plus |
 | Package name | `com.cmps445.expensetracker` |
-| Current version | 2.3.2 (version code 232) |
+| Current version | 2.4 (version code 240) |
 | Android | 7.0 or newer (API 24), phones and tablets |
 | Permissions | **Internet** (to download exchange rates) and **fingerprint** (only used if you turn on the optional app lock) |
 | Signing certificate (SHA-256) | `5e8af70dc04decc0376493e956c9291e07a21232decec29891253697d2e4cb6a` |
-| Languages | English, French, Arabic (full right-to-left layout) |
-| Currencies | US Dollar, Lebanese Pound, Euro, Saudi Riyal, UAE Dirham, Egyptian Pound |
+| Languages | English, Arabic (full right-to-left layout), French, Spanish, Portuguese, German, Russian, Turkish, Indonesian, Italian |
+| Currencies | 147, every currency of the exchange-rate list, each chosen from a searchable list |
 | Price | Free, no ads, no in-app purchases |
 | Data | Stored only on the device; nothing is collected or shared ([privacy policy](PRIVACY.md)) |
 
 ## Features
 
+* **Set up your way:** on the first start, the app asks which country you are in (you pick it
+  from a list; your location is never read), suggests its language and currencies, and lets you
+  choose light or dark, the look, carry over and the app lock. Nothing is chosen for you, and
+  everything can be changed later in Settings.
 * **Income and balance:** add salaries, gifts and refunds; each month shows income, spending,
   the balance and how much of your income you kept.
 * **Bills and subscriptions:** rent, phone plans and subscriptions with their next due date and
-  how often they come back; *Paid* logs the expense and moves the bill on. A *Due soon* card
+  how often they come back (daily to yearly), money you pay or receive; a payment that covers
+  several months is shared over them in budgets and reports; *Paid* logs the expense and moves the bill on. A *Due soon* card
   shows what is late or due within 7 days (no notifications: nothing runs in the background).
 * **Smart insights** on the overview: where the month is heading, categories that went up or
   down, the biggest expense, days without spending. Worked out on the phone from your own data.
@@ -45,12 +50,17 @@ starts new installs in the Classic look.*
   While the lock is on, screenshots and screen recording of the app are blocked.
 * **Quick add that learns:** an expense you log 3 times gets its own one-tap button, with Undo.
   Pin or hide buttons; regular payments (rent, a phone bill) are marked when they are due.
+* **Savings goals, debts and loans:** set money aside without counting it as spent, and keep
+  track of what you owe and what you are owed.
+* **Carry over (optional):** what is left of a month is added to the next month's balance.
 * **Budgets:** a monthly budget plus optional limits per category; bars turn orange at 75% and red
   at 90%, with a warning when a limit is near or passed.
 * **Your own categories** next to the built-in ones, each with its own filter, colour and budget,
   and a ready-made icon picked from its name (Gym, Rent, Coffee...).
 * **One currency for the whole app:** pick a currency anywhere and every total, chart and the
   converter switch to it. Each expense keeps the amount and currency it was entered in.
+* **Converter with your four currencies:** the converter shows the four currencies you choose;
+  they also come first in every currency list.
 * **Live exchange rates** while the app is open, checked before use; works offline with the last
   good rates.
 * **Reports:** monthly totals, the last 6 months as columns or as a trend (trend line, average,
@@ -69,6 +79,33 @@ starts new installs in the Classic look.*
 
 Every version stays available on the [releases page](https://github.com/John318-glitch/expense-tracker-plus-app/releases).
 Installing a newer version over an older one keeps your data.
+
+### 2.4 (December 2026)
+
+* **Ten languages:** Spanish, Portuguese, German, Russian, Turkish, Indonesian and Italian join
+  English, French and Arabic. The **Arabic was rewritten** to read naturally for native
+  speakers; in Lebanon, Syria, Jordan, Palestine and Iraq months use the Levantine names.
+* **Every currency** of the exchange-rate list (147), each chosen from a list you can search by
+  name or code. The chosen value sits in the middle of its button.
+* **First-start setup:** your country (picked by you from a searchable list; the app never
+  reads your location), its suggested language and currency or your own, the converter's four
+  currencies, light or dark, the look, carry over and the app lock. Each step must be answered,
+  and every choice can be changed later in Settings. It also appears once after updating.
+* **Converter with your four currencies**, set in Settings or by tapping one in the converter.
+* No new permissions. The country you pick stays on the phone (see the
+  [privacy policy](PRIVACY.md)). Installs over earlier versions and keeps your data.
+
+### 2.3.3 (December 2026)
+
+This version was not published here separately; it is included in 2.4.
+
+* **Bills** that repeat daily, weekly, monthly, every 2 months, quarterly, half-yearly or yearly,
+  and bills you **receive** (rent from a lodger); a payment covering several months is shared
+  over them in budgets and reports.
+* **Savings goals** and **debts and loans**, on the Budget page.
+* **Carry over:** what is left of a month is added to the next (on by default, Settings).
+* **Fixes:** *Paid* asks first when a bill is not due yet; the keyboard comes back after Android
+  hid it; Backspace works in fields that already hold text.
 
 ### 2.3.2 (December 2026)
 
@@ -140,14 +177,15 @@ Installing a newer version over an older one keeps your data.
 * No account, no sign-in, no analytics, no ads, no crash reporting.
 * The only network use is downloading the public exchange-rate list from FloatRates while the
   app is open. Nothing about you or your expenses is sent.
+* The country you choose is used only on the phone; your location is never read.
 * Nothing runs in the background. Android's cloud backup is switched off for this app; your
   own backup file is made only when you ask, and saved only where you choose.
 * Full details: [PRIVACY.md](PRIVACY.md).
 
 ## Installing
 
-1. Download `ExpenseTracker-2.3.2-standard.apk` from the
-   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.3.2)
+1. Download `ExpenseTracker-2.4-standard.apk` from the
+   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.4)
    (older versions are on the [releases list](https://github.com/John318-glitch/expense-tracker-plus-app/releases)).
 2. Open it on the phone and allow installing apps from that source when Android asks.
 3. Android may show a Play Protect notice because the app is not from Google Play yet. Choose
@@ -156,7 +194,7 @@ Installing a newer version over an older one keeps your data.
 To check the download, compare its SHA-256 with `SHA256SUMS.txt` on the release page:
 
 ```
-08ff563fe530833b12501429caf5b776527d4a9327cab3b51c4af8587db461ff  ExpenseTracker-2.3.2-standard.apk
+d2aa361a7b5b9c75d9832fafbaae72cf6000c1dd8da9d8b24c69544209c6193d  ExpenseTracker-2.4-standard.apk
 ```
 
 The app is signed with the developer's release key; its certificate SHA-256 is listed in

@@ -5,7 +5,7 @@ French, Spanish, Portuguese, German, Russian, Turkish, Indonesian and Italian), 
 currencies** and live exchange rates. No account, no ads, no tracking: your expenses stay
 on your phone.
 
-**[Download version 2.4 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.4)**
+**[Download version 2.4.1 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.4.1)**
 · **[All versions](https://github.com/John318-glitch/expense-tracker-plus-app/releases)**
 · **[What's new](#whats-new-in-each-version)** · **[Privacy policy](PRIVACY.md)**
 
@@ -15,7 +15,7 @@ on your phone.
 | ![Currency converter with four chosen currencies, Arabic (phone, Cedar look)](screenshots/phone-converter-arabic.jpg) | ![Searchable currency list, German](screenshots/phone-currencies-german.jpg) |
 | ![Overview, English (wide layout)](screenshots/pc-overview-english.jpg) | ![Overview, Arabic (wide layout)](screenshots/pc-overview-arabic.jpg) |
 
-*Screenshots of version 2.4 with sample data.*
+*Screenshots of version 2.4 and 2.4.1 with sample data.*
 
 ## App details
 
@@ -23,7 +23,7 @@ on your phone.
 |---|---|
 | App name | Expense Tracker Plus |
 | Package name | `com.cmps445.expensetracker` |
-| Current version | 2.4 (version code 240) |
+| Current version | 2.4.1 (version code 241) |
 | Android | 7.0 or newer (API 24), phones and tablets |
 | Permissions | **Internet** (to download exchange rates) and **fingerprint** (only used if you turn on the optional app lock) |
 | Signing certificate (SHA-256) | `5e8af70dc04decc0376493e956c9291e07a21232decec29891253697d2e4cb6a` |
@@ -48,7 +48,8 @@ on your phone.
   down, the biggest expense, days without spending. Worked out on the phone from your own data.
 * **App lock (optional):** a PIN of 4 to 6 digits, and your fingerprint on Android 9 or newer.
   While the lock is on, screenshots and screen recording of the app are blocked.
-* **Quick add that learns:** an expense you log 3 times gets its own one-tap button, with Undo.
+* **Quick add that learns:** an expense you log twice with the same amount gets its own one-tap
+  button for that amount, with Undo.
   Pin or hide buttons; regular payments (rent, a phone bill) are marked when they are due.
 * **Savings goals, debts and loans:** set money aside without counting it as spent, and keep
   track of what you owe and what you are owed.
@@ -79,6 +80,14 @@ on your phone.
 
 Every version stays available on the [releases page](https://github.com/John318-glitch/expense-tracker-plus-app/releases).
 Installing a newer version over an older one keeps your data.
+
+### 2.4.1 (December 2026)
+
+* **Quick add** now offers a one-tap button only for an expense you logged at least **twice
+  with the same amount**, and the button adds that amount. An expense whose amount changes
+  every time (groceries) no longer gets a button with a guessed amount.
+* No new permissions and no change to how your data is handled. Installs over 2.4 and keeps
+  your data.
 
 ### 2.4 (December 2026)
 
@@ -184,8 +193,8 @@ This version was not published here separately; it is included in 2.4.
 
 ## Installing
 
-1. Download `ExpenseTracker-2.4-standard.apk` from the
-   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.4)
+1. Download `ExpenseTracker-2.4.1-standard.apk` from the
+   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.4.1)
    (older versions are on the [releases list](https://github.com/John318-glitch/expense-tracker-plus-app/releases)).
 2. Open it on the phone and allow installing apps from that source when Android asks.
 3. Android may show a Play Protect notice because the app is not from Google Play yet. Choose
@@ -194,7 +203,7 @@ This version was not published here separately; it is included in 2.4.
 To check the download, compare its SHA-256 with `SHA256SUMS.txt` on the release page:
 
 ```
-d2aa361a7b5b9c75d9832fafbaae72cf6000c1dd8da9d8b24c69544209c6193d  ExpenseTracker-2.4-standard.apk
+2b00c3ad515dfcd7ddfc1a4eeb7c5a390d384890a168cd2b99068be9824b1371  ExpenseTracker-2.4.1-standard.apk
 ```
 
 The app is signed with the developer's release key; its certificate SHA-256 is listed in

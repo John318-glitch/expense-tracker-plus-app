@@ -1,8 +1,8 @@
 # Privacy policy: Expense Tracker Plus
 
-*Effective 3 December 2026. Applies to Expense Tracker Plus for Android, version 2.4.1 (package
+*Effective 4 December 2026. Applies to Expense Tracker Plus for Android, version 2.4.2 (package
 `com.cmps445.expensetracker`), as published on this page. Earlier policies (versions 2.2 to
-2.4) are in this page's history on GitHub.*
+2.4.1) are in this page's history on GitHub.*
 
 Expense Tracker Plus is built so that your financial information stays with you. **The developer
 does not collect, receive, store, sell or share any personal data.**

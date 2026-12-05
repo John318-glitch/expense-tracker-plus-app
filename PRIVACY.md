@@ -1,8 +1,8 @@
 # Privacy policy: Expense Tracker Plus
 
-*Effective 4 December 2026. Applies to Expense Tracker Plus for Android, version 2.4.2 (package
+*Effective 5 December 2026. Applies to Expense Tracker Plus for Android, version 2.5 (package
 `com.cmps445.expensetracker`), as published on this page. Earlier policies (versions 2.2 to
-2.4.1) are in this page's history on GitHub.*
+2.4.2) are in this page's history on GitHub.*
 
 Expense Tracker Plus is built so that your financial information stays with you. **The developer
 does not collect, receive, store, sell or share any personal data.**
@@ -19,8 +19,8 @@ To work, the app saves what you enter, **only in its private storage on your dev
 * your monthly budget and any limits per category;
 * if you turn on the app lock: a salted hash of your PIN (never the PIN itself), your lock
   choices, and the count of wrong PINs with the waiting time;
-* your settings (language, theme, look, currency, carry over, the four converter currencies,
-  tour and setup progress);
+* your settings (language, theme, look, currency, carry over, budget savings, the four
+  converter currencies, tour and setup progress);
 * the **country you choose** in the setup or in Settings. The app never reads your location,
   your phone's region or its language settings: only what you pick from the list. It is used on
   the phone to suggest a language and currencies and to show month names the way they are said
@@ -71,8 +71,15 @@ screen recording and its preview in Recent apps.
 
 ## 5. Background activity
 
-None. The app does not run in the background, schedule tasks or receive system events. When you
-leave the app, it pauses: no exchange-rate download starts until you come back to it.
+None. The app does not run in the background or schedule tasks. When you leave the app, it
+pauses: no exchange-rate download starts until you come back to it.
+
+**Home-screen widget (optional).** If you place the app's widget (Expense | + | Income) on your
+home screen, Android runs a few lines of the app's code when you place it, to draw its buttons.
+The widget never updates by itself, shows no amounts and reads none of your records. To show the
+app's language and light or dark theme, it reads those two settings from the app's own storage;
+it is redrawn only while the app is open, when you change them. A tap on a button opens the app;
+only Android can send events to the widget, and no other app can open the screen behind it.
 
 ## 6. Backups
 

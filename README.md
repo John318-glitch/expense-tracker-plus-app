@@ -5,7 +5,7 @@ French, Spanish, Portuguese, German, Russian, Turkish, Indonesian and Italian), 
 currencies** and live exchange rates. No account, no ads, no tracking: your expenses stay
 on your phone.
 
-**[Download version 2.4.2 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.4.2)**
+**[Download version 2.5 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.5)**
 · **[All versions](https://github.com/John318-glitch/expense-tracker-plus-app/releases)**
 · **[What's new](#whats-new-in-each-version)** · **[Privacy policy](PRIVACY.md)**
 
@@ -23,7 +23,7 @@ on your phone.
 |---|---|
 | App name | Expense Tracker Plus |
 | Package name | `com.cmps445.expensetracker` |
-| Current version | 2.4.2 (version code 242) |
+| Current version | 2.5 (version code 250) |
 | Android | 7.0 or newer (API 24), phones and tablets |
 | Permissions | **Internet** (to download exchange rates) and **fingerprint** (only used if you turn on the optional app lock) |
 | Signing certificate (SHA-256) | `5e8af70dc04decc0376493e956c9291e07a21232decec29891253697d2e4cb6a` |
@@ -37,6 +37,12 @@ on your phone.
 * **Quick to set up:** on the first start, the app asks only which country you are in (you pick
   it from a list; your location is never read) and your language. Everything else starts with
   the suggested choice for that country, and can be changed later in Settings.
+* **Simple to use:** the overview shows your balance, quick add, bills due, this month's cash
+  flow and budget, one insight and your latest records. The **+** button asks *expense or
+  income?* and only the amount is required; a name or description is optional.
+* **Home-screen widget:** one row with **Expense | + | Income** that opens the app straight on
+  the right form. It fills the row of your home screen, follows the app's language and light or
+  dark theme, and shows no amounts.
 * **Income and balance:** add salaries, gifts and refunds; each month shows income, spending,
   the balance and how much of your income you kept.
 * **Bills and subscriptions:** rent, phone plans and subscriptions with their next due date and
@@ -53,7 +59,9 @@ on your phone.
 * **Savings goals, debts and loans:** set money aside without counting it as spent, and keep
   track of what you owe and what you are owed.
 * **Carry over (optional):** what is left of a month is added to the next month's balance.
-* **Budgets:** a monthly budget plus optional limits per category; bars turn orange at 75% and red
+* **Budget savings (optional):** what your income leaves above the budget goes into savings
+  at once; if you overspend, the extra comes out of those savings and the app tells you how much.
+* **Budgets:** set or change the monthly budget straight from the overview; a monthly budget plus optional limits per category; bars turn orange at 75% and red
   at 90%, with a warning when a limit is near or passed.
 * **Your own categories** next to the built-in ones, each with its own filter, colour and budget,
   and a ready-made icon picked from its name (Gym, Rent, Coffee...).
@@ -79,6 +87,27 @@ on your phone.
 
 Every version stays available on the [releases page](https://github.com/John318-glitch/expense-tracker-plus-app/releases).
 Installing a newer version over an older one keeps your data.
+
+### 2.5 (December 2026)
+
+* **A simpler overview:** your balance, quick add, bills due, the cash-flow and budget cards,
+  one insight (tap *See all* for the rest), a *Top spending* line and your latest records. The
+  category chart moved to Reports; the converter opens from the **⇄** button.
+* **Set the budget from the overview:** tap the budget card to set or change it.
+* **Budget savings:** income minus the budget is saved at once; when you overspend, the extra
+  is taken from those savings and the app warns you with the amount. It can be turned off in
+  Settings.
+* **The + button** asks *expense or income?* with two large buttons. Only the amount is
+  required: names and descriptions are optional everywhere.
+* **Budget page** in four parts: Budget, Bills, Savings and Debts.
+* **Reports** open on the trend of the last 6 months; **Settings** are grouped (General,
+  Appearance, Money, Security and privacy, Data, Help) with *Delete all* on its own at the end.
+* **A shorter tour** (6 steps); the rest is shown in "what's new".
+* **Home-screen widget:** Expense | + | Income in one row as wide as your home screen. Each
+  button shows your tap and opens the app on that form (after the app lock, if it is on). It
+  uses the app's language and light or dark theme and changes as soon as you change them in
+  the app. It shows no amounts and never updates by itself.
+* No new permissions. Installs over 2.2 to 2.4.2 and keeps your data.
 
 ### 2.4.2 (December 2026)
 
@@ -201,14 +230,15 @@ This version was not published here separately; it is included in 2.4.
 * The only network use is downloading the public exchange-rate list from FloatRates while the
   app is open. Nothing about you or your expenses is sent.
 * The country you choose is used only on the phone; your location is never read.
-* Nothing runs in the background. Android's cloud backup is switched off for this app; your
+* Nothing runs in the background. The home-screen widget shows no data and is drawn only
+  when you place it or while the app is open. Android's cloud backup is switched off for this app; your
   own backup file is made only when you ask, and saved only where you choose.
 * Full details: [PRIVACY.md](PRIVACY.md).
 
 ## Installing
 
-1. Download `ExpenseTracker-2.4.2-standard.apk` from the
-   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.4.2)
+1. Download `ExpenseTracker-2.5-standard.apk` from the
+   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.5)
    (older versions are on the [releases list](https://github.com/John318-glitch/expense-tracker-plus-app/releases)).
 2. Open it on the phone and allow installing apps from that source when Android asks.
 3. Android may show a Play Protect notice because the app is not from Google Play yet. Choose
@@ -217,7 +247,7 @@ This version was not published here separately; it is included in 2.4.
 To check the download, compare its SHA-256 with `SHA256SUMS.txt` on the release page:
 
 ```
-b865ad07bf09e6a481c8755ef0d2fb1091cd848e84adcf07908aa3fe2df078f7  ExpenseTracker-2.4.2-standard.apk
+3bb1d17e36459375f8a1b609954ecaae7cb92c5262bebf072772a626fa3ce4a0  ExpenseTracker-2.5-standard.apk
 ```
 
 The app is signed with the developer's release key; its certificate SHA-256 is listed in

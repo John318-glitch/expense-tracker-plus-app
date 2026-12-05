@@ -5,7 +5,7 @@ French, Spanish, Portuguese, German, Russian, Turkish, Indonesian and Italian), 
 currencies** and live exchange rates. No account, no ads, no tracking: your expenses stay
 on your phone.
 
-**[Download version 2.5 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.5)**
+**[Download version 2.5.1 (Android 7.0 or newer)](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.5.1)**
 · **[All versions](https://github.com/John318-glitch/expense-tracker-plus-app/releases)**
 · **[What's new](#whats-new-in-each-version)** · **[Privacy policy](PRIVACY.md)**
 
@@ -25,7 +25,7 @@ on your phone.
 |---|---|
 | App name | Expense Tracker Plus |
 | Package name | `com.cmps445.expensetracker` |
-| Current version | 2.5 (version code 250) |
+| Current version | 2.5.1 (version code 251) |
 | Android | 7.0 or newer (API 24), phones and tablets |
 | Permissions | **Internet** (to download exchange rates) and **fingerprint** (only used if you turn on the optional app lock) |
 | Signing certificate (SHA-256) | `5e8af70dc04decc0376493e956c9291e07a21232decec29891253697d2e4cb6a` |
@@ -89,6 +89,16 @@ on your phone.
 
 Every version stays available on the [releases page](https://github.com/John318-glitch/expense-tracker-plus-app/releases).
 Installing a newer version over an older one keeps your data.
+
+### 2.5.1 (December 2026)
+
+* **Swipes no longer press buttons.** On phones whose screen runs right to the edge, swiping up
+  from the bottom to close the app, or in from the side to go back, could press the **+**
+  button or a tab under your finger. Now a touch that Android takes for one of its gestures is
+  ignored, a finger that slides is treated as a swipe and not a tap, and a touch that starts on
+  the very edge of the screen presses nothing. Normal taps work as before.
+* No new permissions and no change to how your data is handled. Installs over 2.2 to 2.5 and
+  keeps your data.
 
 ### 2.5 (December 2026)
 
@@ -239,8 +249,8 @@ This version was not published here separately; it is included in 2.4.
 
 ## Installing
 
-1. Download `ExpenseTracker-2.5-standard.apk` from the
-   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.5)
+1. Download `ExpenseTracker-2.5.1-standard.apk` from the
+   [release page](https://github.com/John318-glitch/expense-tracker-plus-app/releases/tag/v2.5.1)
    (older versions are on the [releases list](https://github.com/John318-glitch/expense-tracker-plus-app/releases)).
 2. Open it on the phone and allow installing apps from that source when Android asks.
 3. Android may show a Play Protect notice because the app is not from Google Play yet. Choose
@@ -249,7 +259,7 @@ This version was not published here separately; it is included in 2.4.
 To check the download, compare its SHA-256 with `SHA256SUMS.txt` on the release page:
 
 ```
-3bb1d17e36459375f8a1b609954ecaae7cb92c5262bebf072772a626fa3ce4a0  ExpenseTracker-2.5-standard.apk
+9e53d5251d4acc6f3ebe51ea3847632603cad7758ff6e21c033836d07b719c16  ExpenseTracker-2.5.1-standard.apk
 ```
 
 The app is signed with the developer's release key; its certificate SHA-256 is listed in

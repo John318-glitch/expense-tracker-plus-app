@@ -11,11 +11,13 @@ on your phone.
 
 | | |
 |---|---|
-| ![Overview, English (phone, Classic look)](screenshots/phone-overview-english.jpg) | ![First-start setup: language and currency suggested for the chosen country](screenshots/phone-setup-english.jpg) |
-| ![Currency converter with four chosen currencies, Arabic (phone, Cedar look)](screenshots/phone-converter-arabic.jpg) | ![Searchable currency list, German](screenshots/phone-currencies-german.jpg) |
+| ![Overview: balance, quick add, cash flow and budget (phone, Classic look)](screenshots/phone-overview-english.jpg) | ![The + button: expense or income?](screenshots/phone-add-english.jpg) |
+| ![Budget page with its Budget, Bills, Savings and Debts parts](screenshots/phone-budget-english.jpg) | ![Reports: the trend of the last 6 months](screenshots/phone-reports-english.jpg) |
+| ![Currency converter with four chosen currencies, Arabic (phone, Cedar look)](screenshots/phone-converter-arabic.jpg) | ![First-start setup: language and currency suggested for the chosen country](screenshots/phone-setup-english.jpg) |
 | ![Overview, English (wide layout)](screenshots/pc-overview-english.jpg) | ![Overview, Arabic (wide layout)](screenshots/pc-overview-arabic.jpg) |
+| ![Searchable currency list, German](screenshots/phone-currencies-german.jpg) | |
 
-*Screenshots of version 2.4 and 2.4.1 with sample data.*
+*Screenshots of version 2.5 with sample data (the setup and the currency list are unchanged since 2.4).*
 
 ## App details
 
